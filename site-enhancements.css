@@ -215,3 +215,12 @@ body:has(#chatbot-main-card) #btn-open-db-drawer {
 .msi-box { height: auto; line-height: 0; }
 .msi-bg { display: none; }
 .msi-fg { position: relative; display: block; width: 100%; height: auto; transform: scale(1.03); }
+
+/* Process gallery (e.g. Maquinados equipment) */
+.msg-wrap { padding-top: 2rem; border-top: 1px solid rgba(39,39,42,0.8); display: flex; flex-direction: column; gap: 1.5rem; }
+.msg-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+@media (min-width: 640px) { .msg-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .msg-grid { grid-template-columns: repeat(3, 1fr); } }
+.msg-item { margin: 0; border: 2px solid rgba(197,155,39,0.6); border-radius: 1rem; overflow: hidden; background: #0c0d10; }
+.msg-item img { display: block; width: 100%; height: auto; }
+.msg-item figcaption { padding: 12px 14px; font-size: 0.9rem; font-weight: 700; color: #f5d47a; text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.3; }
